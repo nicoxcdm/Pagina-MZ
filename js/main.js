@@ -343,12 +343,12 @@ document.addEventListener('DOMContentLoaded', () => {
         if (savedGallery && savedGallery !== 'null' && savedGallery !== 'undefined') {
             galleryItems = JSON.parse(savedGallery);
         } else {
-            // Valores por defecto (mockups): foto del disertante, masterclass y fondo hero
+            // Valores predeterminados con logo oficial y foto de disertante
             const mainImg = document.querySelector(`img[data-speaker-id="${speakerId}"]`);
-            const mainSrc = mainImg ? mainImg.getAttribute('src') : 'assets/logo2.png';
+            const mainSrc = mainImg ? mainImg.getAttribute('src') : 'assets/logo-mz.png';
             galleryItems = [
                 { type: 'image', src: mainSrc },
-                { type: 'image', src: 'assets/logo2.png' }
+                { type: 'image', src: 'assets/logo-mz.png' }
             ];
         }
         
@@ -453,11 +453,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 galleryItems = JSON.parse(savedGallery);
             } else {
                 const mainImg = document.querySelector(`img[data-speaker-id="${activeGallerySpeakerId}"]`);
-                const mainSrc = mainImg ? mainImg.src : 'assets/masterclass.png';
+                const mainSrc = mainImg ? mainImg.src : 'assets/logo-mz.png';
                 galleryItems = [
                     { type: 'image', src: mainSrc },
-                    { type: 'image', src: 'assets/masterclass.png' },
-                    { type: 'image', src: 'assets/hero-bg.png' }
+                    { type: 'image', src: 'assets/logo-mz.png' }
                 ];
             }
 
@@ -499,11 +498,10 @@ document.addEventListener('DOMContentLoaded', () => {
                                 galleryItems = JSON.parse(savedGallery);
                             } else {
                                 const mainImg = document.querySelector(`img[data-speaker-id="${activeGallerySpeakerId}"]`);
-                                const mainSrc = mainImg ? mainImg.src : 'assets/masterclass.png';
+                                const mainSrc = mainImg ? mainImg.src : 'assets/logo-mz.png';
                                 galleryItems = [
                                     { type: 'image', src: mainSrc },
-                                    { type: 'image', src: 'assets/masterclass.png' },
-                                    { type: 'image', src: 'assets/hero-bg.png' }
+                                    { type: 'image', src: 'assets/logo-mz.png' }
                                 ];
                             }
                             
@@ -537,11 +535,10 @@ document.addEventListener('DOMContentLoaded', () => {
                     galleryItems = JSON.parse(savedGallery);
                 } else {
                     const mainImg = document.querySelector(`img[data-speaker-id="${activeGallerySpeakerId}"]`);
-                    const mainSrc = mainImg ? mainImg.src : 'assets/masterclass.png';
+                    const mainSrc = mainImg ? mainImg.src : 'assets/logo-mz.png';
                     galleryItems = [
                         { type: 'image', src: mainSrc },
-                        { type: 'image', src: 'assets/masterclass.png' },
-                        { type: 'image', src: 'assets/hero-bg.png' }
+                        { type: 'image', src: 'assets/logo-mz.png' }
                     ];
                 }
                 
