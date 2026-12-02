@@ -424,6 +424,21 @@ header {
     color: #4E3B34 !important;
 }
 
+.hero-logo-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 18px auto 24px auto;
+}
+
+.hero-logo-img {
+    max-width: 440px;
+    width: 88%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
 .hero-title .text-gold {
     background: linear-gradient(135deg, #4E3B34 0%, #0D9B69 100%) !important;
     -webkit-background-clip: text !important;
