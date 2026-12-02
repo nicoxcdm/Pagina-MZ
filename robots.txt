@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pagina-mz.vercel.app/sitemap.xml
+Sitemap: https://marcelazelaya.com/sitemap.xml
