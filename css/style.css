@@ -962,12 +962,21 @@ header {
     }
     .digital-unit-header {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: center;
+        text-align: center;
     }
     .digital-unit-info {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: center;
+        text-align: center;
         gap: 14px;
+    }
+    .digital-unit-info .feature-card-title,
+    .digital-unit-info .feature-card-desc {
+        text-align: center !important;
+    }
+    .digital-unit-header .btn-premium {
+        margin: 0 auto;
     }
 }
 
