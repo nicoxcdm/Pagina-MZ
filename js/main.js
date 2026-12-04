@@ -875,7 +875,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!container) return;
 
         const PLATFORM_BASE = 'https://plataforma.marcelazelaya.com';
-        const API_URL = `${PLATFORM_BASE}/api/public/courses`;
+        const API_URL = 'https://plataforma-mz.onrender.com/api/public/courses';
 
         const renderFallback = () => {
             container.innerHTML = '';
