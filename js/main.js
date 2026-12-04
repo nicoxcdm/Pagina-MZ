@@ -868,4 +868,86 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Inicializar video al cargar la página
     updateIntroVideo();
+
+    // --- 9. CURSOS EN VIVO DESDE LA PLATAFORMA (plataforma.marcelazelaya.com) ---
+    const initLiveCourses = async () => {
+        const container = document.getElementById('live-courses-grid');
+        if (!container) return;
+
+        const PLATFORM_BASE = 'https://plataforma.marcelazelaya.com';
+        const API_URL = `${PLATFORM_BASE}/api/public/courses`;
+
+        const renderFallback = () => {
+            container.innerHTML = '';
+            const box = document.createElement('div');
+            box.className = 'live-courses-status';
+            box.textContent = 'Explora todos nuestros cursos, carreras y diplomaturas vigentes directamente en la Plataforma E-Learning.';
+            container.appendChild(box);
+        };
+
+        try {
+            const response = await fetch(API_URL, { headers: { 'Accept': 'application/json' } });
+            if (!response.ok) throw new Error('HTTP ' + response.status);
+            const payload = await response.json();
+            const courses = Array.isArray(payload) ? payload : (payload.courses || payload.data || []);
+
+            if (!Array.isArray(courses) || courses.length === 0) {
+                renderFallback();
+                return;
+            }
+
+            container.innerHTML = '';
+            courses.forEach((course) => {
+                const title = course.title || course.nombre || 'Curso de Formación';
+                const desc = course.description || course.descripcion || 'Capacitación profesional online con certificación.';
+                const imgSrc = course.imageUrl || course.image || course.thumbnail || course.coverImage || 'assets/logo-mz.png';
+                const slugOrId = course.slug || course.id || '';
+                const courseUrl = course.url || (slugOrId ? `${PLATFORM_BASE}/cursos/${encodeURIComponent(slugOrId)}` : PLATFORM_BASE);
+
+                const card = document.createElement('a');
+                card.className = 'course-live-card';
+                card.href = courseUrl;
+                card.target = '_blank';
+                card.rel = 'noopener noreferrer';
+
+                const imgWrap = document.createElement('div');
+                imgWrap.className = 'course-live-img-wrap';
+
+                const img = document.createElement('img');
+                img.className = 'course-live-img';
+                img.src = imgSrc;
+                img.alt = title;
+                img.loading = 'lazy';
+                img.onerror = () => { img.src = 'assets/logo-mz.png'; };
+                imgWrap.appendChild(img);
+
+                const body = document.createElement('div');
+                body.className = 'course-live-body';
+
+                const h6 = document.createElement('h6');
+                h6.className = 'course-live-title';
+                h6.textContent = title;
+
+                const p = document.createElement('p');
+                p.className = 'course-live-desc';
+                p.textContent = desc;
+
+                const cta = document.createElement('span');
+                cta.className = 'course-live-cta';
+                cta.textContent = 'Ver curso en Plataforma →';
+
+                body.appendChild(h6);
+                body.appendChild(p);
+                body.appendChild(cta);
+
+                card.appendChild(imgWrap);
+                card.appendChild(body);
+                container.appendChild(card);
+            });
+        } catch (err) {
+            renderFallback();
+        }
+    };
+
+    initLiveCourses();
 });

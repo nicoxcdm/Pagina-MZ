@@ -99,7 +99,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600&display=swap" rel="stylesheet">
 
     <!-- CSS Estilos -->
-    <link rel="stylesheet" href="css/style.css?v=6.2">
+    <link rel="stylesheet" href="css/style.css?v=6.3">
 </head>
 <body>
 
@@ -323,53 +323,65 @@
                 </article>
             </div>
 
-            <!-- UNIDADES DE NEGOCIO -->
-            <div id="unidades-negocio" style="padding-top: 30px;">
+            <!-- UNIDADES DE NEGOCIOS DIGITALES -->
+            <div id="unidades-negocio" style="padding-top: 30px; margin-bottom: 60px;">
                 <div class="text-center reveal">
-                    <span class="about-intro-badge">Ecosistema MZ</span>
-                    <h3 class="section-title" style="font-size: 2.4rem;">Unidades de <span class="text-gold">Negocio</span></h3>
-                    <p class="section-subtitle">Tres pilares de excelencia enfocados en la educación, la atención estética y el abastecimiento.</p>
+                    <span class="about-intro-badge">Ecosistema Digital MZ</span>
+                    <h3 class="section-title" style="font-size: 2.4rem;">Unidades de <span class="text-gold">Negocios Digitales</span></h3>
+                    <p class="section-subtitle">Nuestra plataforma de formación online y tienda profesional de productos, disponibles las 24 horas.</p>
                 </div>
 
-                <div class="features-grid">
-                    <!-- Unidad 1 -->
-                    <article class="feature-card reveal delay-100">
-                        <div class="feature-icon-wrapper">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-                                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-                            </svg>
+                <div class="digital-units-stack">
+                    <!-- BLOQUE 1: PLATAFORMA E-LEARNING + CURSOS EN VIVO -->
+                    <article class="digital-unit-block reveal delay-100">
+                        <div class="digital-unit-header">
+                            <div class="digital-unit-info">
+                                <div class="feature-icon-wrapper" style="margin: 0; flex-shrink: 0;">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                        <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="digital-unit-tag">E-Learning · Formación Online</span>
+                                    <h4 class="feature-card-title" style="margin-bottom: 6px; text-align: left;">1. Plataforma de Formación Académica</h4>
+                                    <p class="feature-card-desc" style="margin-bottom: 0; text-align: left;">Capacitación técnica y científica online para formar profesionales capacitados, independientes y actualizados.</p>
+                                </div>
+                            </div>
+                            <a href="https://plataforma.marcelazelaya.com" target="_blank" rel="noopener noreferrer" class="btn-premium btn-primary" style="flex-shrink: 0;">Ir a Plataforma</a>
                         </div>
-                        <h4 class="feature-card-title">1. Escuela de Formación Académica</h4>
-                        <p class="feature-card-desc">Capacitación técnica y científica para formar profesionales capacitados, independientes y actualizados.</p>
-                        <a href="https://plataforma.marcelazelaya.com" target="_blank" rel="noopener noreferrer" class="btn-premium btn-secondary">Ir a Plataforma</a>
+
+                        <!-- Cursos disponibles en vivo desde plataforma.marcelazelaya.com -->
+                        <div class="live-courses-wrapper">
+                            <div class="live-courses-header">
+                                <span class="live-dot"></span>
+                                <h5>Cursos Disponibles en la Plataforma</h5>
+                            </div>
+                            <div id="live-courses-grid" class="live-courses-grid">
+                                <div class="live-courses-status">Cargando cursos disponibles...</div>
+                            </div>
+                        </div>
                     </article>
 
-                    <!-- Unidad 2 -->
-                    <article class="feature-card reveal delay-200">
-                        <div class="feature-icon-wrapper">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                                <circle cx="12" cy="12" r="10"></circle>
-                                <polyline points="12 6 12 12 16 14"></polyline>
-                            </svg>
+                    <!-- BLOQUE 2: E-COMMERCE / PRODUCTOS -->
+                    <article class="digital-unit-block reveal delay-200">
+                        <div class="digital-unit-header">
+                            <div class="digital-unit-info">
+                                <div class="feature-icon-wrapper" style="margin: 0; flex-shrink: 0;">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <span class="digital-unit-tag">E-Commerce · Tienda Online</span>
+                                    <h4 class="feature-card-title" style="margin-bottom: 6px; text-align: left;">2. E-Commerce & Multidistribuidora Profesional</h4>
+                                    <p class="feature-card-desc" style="margin-bottom: 0; text-align: left;">Insumos, cosmecéutica y soluciones profesionales de calidad para abastecer e impulsar el crecimiento del sector.</p>
+                                </div>
+                            </div>
+                            <a href="https://tienda.marcelazelaya.com" target="_blank" rel="noopener noreferrer" class="btn-premium btn-primary" style="flex-shrink: 0;">Ver Productos</a>
                         </div>
-                        <h4 class="feature-card-title">2. Centro de Estética Avanzada</h4>
-                        <p class="feature-card-desc">Tratamientos enfocados en la salud cutánea, el bienestar integral y la autoestima sin distinción de género.</p>
-                        <a href="https://wa.me/5493872110233?text=Hola%20Marcela%20Zelaya%2C%20quisiera%20consultar%20por%20tratamientos%20en%20el%20Centro%20de%20Est%C3%A9tica" target="_blank" rel="noopener noreferrer" class="btn-premium btn-secondary">Agendar Turno</a>
-                    </article>
-
-                    <!-- Unidad 3 -->
-                    <article class="feature-card reveal delay-300">
-                        <div class="feature-icon-wrapper">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
-                                <line x1="3" y1="6" x2="21" y2="6"></line>
-                                <path d="M16 10a4 4 0 0 1-8 0"></path>
-                            </svg>
-                        </div>
-                        <h4 class="feature-card-title">3. Multidistribuidora Profesional</h4>
-                        <p class="feature-card-desc">Insumos y soluciones de calidad para abastecer e impulsar el crecimiento de profesionales del sector.</p>
-                        <a href="https://tienda.marcelazelaya.com" target="_blank" rel="noopener noreferrer" class="btn-premium btn-secondary">Ver Productos</a>
                     </article>
                 </div>
             </div>
@@ -470,7 +482,7 @@
     </footer>
 
     <!-- JS Scripts -->
-    <script src="js/main.js?v=5.0"></script>
+    <script src="js/main.js?v=6.0"></script>
 
     <!-- BOTÓN FLOTANTE DE WHATSAPP -->
     <a href="https://wa.me/5493872110233?text=Hola%20Marcela%20Zelaya%2C%20quisiera%20recibir%20informaci%C3%B3n" class="whatsapp-float-btn" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
