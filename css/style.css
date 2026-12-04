@@ -851,6 +851,20 @@ header {
     flex: 1;
 }
 
+.course-live-badge {
+    display: inline-block;
+    align-self: flex-start;
+    background: #F1DDD4;
+    color: #A86B5A;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 4px 10px;
+    border-radius: 50px;
+    margin-bottom: 10px;
+}
+
 .course-live-title {
     font-size: 1.05rem;
     font-weight: 700;

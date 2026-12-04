@@ -924,6 +924,16 @@ document.addEventListener('DOMContentLoaded', () => {
                 const body = document.createElement('div');
                 body.className = 'course-live-body';
 
+                const rawKind = (course.kind || '').toString().toLowerCase();
+                const kindLabel = rawKind === 'taller' ? 'Taller' : (rawKind === 'curso' ? 'Curso' : (course.kind || ''));
+                const modalityLabel = course.modality ? (course.modality.charAt(0).toUpperCase() + course.modality.slice(1)) : '';
+                if (kindLabel || modalityLabel) {
+                    const badge = document.createElement('span');
+                    badge.className = 'course-live-badge';
+                    badge.textContent = [kindLabel, modalityLabel].filter(Boolean).join(' · ');
+                    body.appendChild(badge);
+                }
+
                 const h6 = document.createElement('h6');
                 h6.className = 'course-live-title';
                 h6.textContent = title;
@@ -934,7 +944,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
                 const cta = document.createElement('span');
                 cta.className = 'course-live-cta';
-                cta.textContent = 'Ver curso en Plataforma →';
+                cta.textContent = rawKind === 'taller' ? 'Ver taller en Plataforma →' : 'Ver curso en Plataforma →';
 
                 body.appendChild(h6);
                 body.appendChild(p);
