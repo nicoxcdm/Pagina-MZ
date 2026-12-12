@@ -399,7 +399,8 @@ header {
         transition: var(--transition-smooth);
         border-top: 1px solid var(--color-gold);
     }
-    .nav-menu.active {
+    .nav-menu.active,
+    .nav-links-container.active .nav-menu {
         transform: translateY(0);
         opacity: 1;
         visibility: visible;

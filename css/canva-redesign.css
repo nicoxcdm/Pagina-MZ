@@ -1,0 +1,760 @@
+/* ==========================================================================
+   CANVA REDESIGN — WEB MARCELA ZELAYA
+   Exact visual alignment with Canva 5-page design
+   ========================================================================== */
+
+:root {
+    --mz-blush-bg: #f0ddd4;
+    --mz-peach: #e2b7a7;
+    --mz-peach-hover: #d7a694;
+    --mz-terracotta: #a86b5a;
+    --mz-terracotta-dark: #935b4b;
+    --mz-body-gray: #737373;
+    --mz-white: #ffffff;
+    --mz-offwhite: #faf6f4;
+    --mz-whatsapp: #2fd46a;
+    --mz-gold-gradient: linear-gradient(180deg, #e2c485 0%, #8a6937 100%);
+}
+
+body.canva-theme {
+    background-color: var(--mz-white);
+    color: var(--mz-body-gray);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ==========================================================================
+   HEADER / NAVBAR (Persistent #e2b7a7 bar with pill buttons)
+   ========================================================================== */
+body.canva-theme #main-header {
+    background: var(--mz-peach) !important;
+    box-shadow: 0 4px 16px rgba(130, 82, 68, 0.16) !important;
+    border-bottom: none !important;
+    padding: 12px 0 !important;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+body.canva-theme #main-header.scrolled {
+    background: rgba(226, 183, 167, 0.97) !important;
+    backdrop-filter: blur(8px);
+}
+
+body.canva-theme .nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+body.canva-theme .canva-brand-wordmark {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #fffaf7;
+    line-height: 1.1;
+}
+
+body.canva-theme .canva-brand-name {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.45rem;
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    color: #fffaf7;
+    text-transform: uppercase;
+}
+
+body.canva-theme .canva-brand-sub {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.56rem;
+    font-weight: 500;
+    letter-spacing: 0.24em;
+    color: rgba(255, 250, 247, 0.92);
+    text-transform: uppercase;
+    margin-top: 3px;
+}
+
+body.canva-theme .canva-brand-sub::before,
+body.canva-theme .canva-brand-sub::after {
+    content: '';
+    display: inline-block;
+    width: 24px;
+    height: 1px;
+    background: rgba(255, 250, 247, 0.75);
+}
+
+body.canva-theme .nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    list-style: none;
+}
+
+body.canva-theme #main-header .nav-item a {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    background: #f4f2f1 !important;
+    background-color: #f4f2f1 !important;
+    color: #dca693 !important;
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 0.78rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.02em !important;
+    text-transform: uppercase !important;
+    padding: 11px 24px !important;
+    border-radius: 999px !important;
+    border: none !important;
+    box-shadow: 0 6px 14px rgba(125, 75, 60, 0.22) !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+body.canva-theme #main-header .nav-item a::after {
+    display: none !important;
+}
+
+body.canva-theme #main-header .nav-item a:hover,
+body.canva-theme #main-header .nav-item.active a {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    color: #c98c78 !important;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px rgba(125, 75, 60, 0.28) !important;
+}
+
+body.canva-theme .mobile-menu-btn span {
+    background: #ffffff !important;
+}
+
+/* ==========================================================================
+   PAGE 1 — HERO SECTION
+   ========================================================================== */
+.canva-hero {
+    position: relative;
+    min-height: calc(100vh - 72px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f4f3f2;
+    background-image: url('../assets/hero-canva-bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 64px 24px;
+    overflow: hidden;
+}
+
+.canva-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(246, 245, 244, 0.86) 0%, rgba(246, 245, 244, 0.42) 52%, rgba(246, 245, 244, 0.05) 100%);
+    pointer-events: none;
+}
+
+.canva-hero-inner {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.canva-hero-logo {
+    width: 100%;
+    max-width: 470px;
+    height: auto;
+    margin-bottom: 24px;
+    filter: drop-shadow(0 6px 18px rgba(138, 105, 55, 0.12));
+}
+
+.canva-hero-tagline {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+    font-weight: 700;
+    line-height: 1.32;
+    letter-spacing: 0.01em;
+    background: var(--mz-gold-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 34px;
+}
+
+.canva-hero-tagline span {
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.canva-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+}
+
+.canva-pill-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 220px;
+    padding: 15px 34px;
+    border-radius: 999px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(168, 107, 90, 0.22);
+    transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+}
+
+.canva-pill-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(168, 107, 90, 0.3);
+}
+
+.canva-pill-primary {
+    background: var(--mz-terracotta);
+}
+
+.canva-pill-primary:hover {
+    background: var(--mz-terracotta-dark);
+}
+
+.canva-pill-secondary {
+    background: var(--mz-peach);
+}
+
+.canva-pill-secondary:hover {
+    background: var(--mz-peach-hover);
+}
+
+/* ==========================================================================
+   PAGE 2 — CENTRO DE ESTÉTICA (Blush #f0ddd4 section)
+   ========================================================================== */
+.canva-centro {
+    background-color: var(--mz-blush-bg);
+    padding: 88px 0 96px;
+}
+
+.canva-pill-badge {
+    display: inline-block;
+    background: var(--mz-terracotta);
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 8px 24px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+}
+
+.canva-section-heading {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    color: var(--mz-terracotta);
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+    margin-bottom: 12px;
+}
+
+.canva-section-sub {
+    font-size: 1rem;
+    color: var(--mz-body-gray);
+    max-width: 600px;
+    margin: 0 auto 44px;
+    line-height: 1.55;
+}
+
+.canva-centro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.08fr;
+    gap: 32px;
+    align-items: stretch;
+    max-width: 1020px;
+    margin: 0 auto;
+}
+
+.canva-centro-card {
+    background: #fcfaf9;
+    border-radius: 22px;
+    padding: 36px 34px;
+    box-shadow: 0 14px 36px rgba(138, 92, 78, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.canva-info-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.canva-info-row:last-of-type {
+    margin-bottom: 0;
+}
+
+.canva-icon-circle {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: var(--mz-peach);
+    color: #5e3c32;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.canva-icon-circle.whatsapp {
+    background: var(--mz-whatsapp);
+    color: #ffffff;
+}
+
+.canva-info-content {
+    flex: 1;
+}
+
+.canva-info-content h4 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #3d2e29;
+    margin-bottom: 4px;
+    letter-spacing: 0;
+}
+
+.canva-info-content p,
+.canva-info-content a {
+    font-size: 0.9rem;
+    color: #4d3d38;
+    font-weight: 500;
+}
+
+.canva-info-content a:hover {
+    color: var(--mz-terracotta);
+}
+
+.canva-schedule {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 4px;
+}
+
+.canva-schedule td {
+    padding: 3px 0;
+    font-size: 0.86rem;
+    color: #4d3d38;
+}
+
+.canva-schedule td.time {
+    text-align: right;
+    font-weight: 600;
+}
+
+.canva-schedule td.closed {
+    color: var(--mz-terracotta);
+    font-weight: 500;
+}
+
+.canva-centro-cta {
+    margin-top: 28px;
+    width: 100%;
+    background: var(--mz-peach);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.86rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 15px 24px;
+    border-radius: 999px;
+    text-align: center;
+    display: block;
+    box-shadow: 0 8px 20px rgba(168, 107, 90, 0.18);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.canva-centro-cta:hover {
+    background: var(--mz-terracotta);
+    transform: translateY(-2px);
+}
+
+.canva-map-card {
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 14px 36px rgba(138, 92, 78, 0.12);
+    min-height: 430px;
+    background: #ffffff;
+}
+
+.canva-map-card iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 430px;
+    border: 0;
+    display: block;
+}
+
+/* ==========================================================================
+   PAGE 3 — 3 FEATURE PHOTO CARDS (White #ffffff section)
+   ========================================================================== */
+.canva-pillars {
+    background: var(--mz-white);
+    padding: 88px 0;
+}
+
+.canva-pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.canva-pillar-card {
+    position: relative;
+    border-radius: 28px;
+    overflow: hidden;
+    aspect-ratio: 4 / 4.7;
+    box-shadow: 0 18px 40px rgba(80, 52, 44, 0.16);
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+}
+
+.canva-pillar-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 24px 48px rgba(80, 52, 44, 0.22);
+}
+
+.canva-pillar-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.canva-pillar-card:hover img {
+    transform: scale(1.04);
+}
+
+/* ==========================================================================
+   PAGE 4 — ¿QUIÉN SOY? & NUESTRA HISTORIA (Blush #f0ddd4 section)
+   ========================================================================== */
+.canva-about {
+    background: var(--mz-blush-bg);
+    padding: 96px 0;
+}
+
+.canva-about-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 44px;
+    align-items: center;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.canva-profile-card {
+    display: grid;
+    grid-template-columns: 0.92fr 1.08fr;
+    border-radius: 26px;
+    overflow: hidden;
+    background: var(--mz-terracotta);
+    box-shadow: 0 18px 42px rgba(138, 92, 78, 0.16);
+}
+
+.canva-profile-photo {
+    width: 100%;
+    height: 100%;
+    min-height: 410px;
+    overflow: hidden;
+    background: #e9e4e1;
+}
+
+.canva-profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+.canva-profile-body {
+    padding: 36px 30px;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.canva-profile-body h2 {
+    font-size: 2.15rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 14px;
+    letter-spacing: -0.01em;
+}
+
+.canva-profile-lead {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    line-height: 1.45;
+    letter-spacing: 0.02em;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.canva-profile-body p {
+    font-size: 0.86rem;
+    line-height: 1.58;
+    color: rgba(255, 255, 255, 0.92);
+    margin-bottom: 14px;
+}
+
+.canva-profile-body p:last-child {
+    margin-bottom: 0;
+}
+
+.canva-history-col h2 {
+    font-size: clamp(2rem, 3.4vw, 2.85rem);
+    font-weight: 800;
+    color: var(--mz-terracotta);
+    margin-bottom: 14px;
+    letter-spacing: -0.01em;
+}
+
+.canva-history-lead {
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--mz-terracotta);
+    line-height: 1.4;
+    margin-bottom: 18px;
+}
+
+.canva-history-col p {
+    font-size: 0.94rem;
+    color: var(--mz-body-gray);
+    line-height: 1.62;
+    margin-bottom: 16px;
+}
+
+.canva-history-callout {
+    background: #fcfaf9;
+    border-left: 4px solid var(--mz-terracotta);
+    padding: 20px 24px;
+    margin-top: 24px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #5c5452;
+    line-height: 1.5;
+    box-shadow: 0 8px 22px rgba(138, 92, 78, 0.08);
+}
+
+/* ==========================================================================
+   UNIDADES DE NEGOCIOS DIGITALES (Harmonized with Canva palette)
+   ========================================================================== */
+.canva-digital-units {
+    background: #faf6f4;
+    padding: 80px 0;
+    border-top: 1px solid #ecd9d0;
+    border-bottom: 1px solid #ecd9d0;
+}
+
+/* ==========================================================================
+   PAGE 5 — MISIÓN, VISIÓN & VALORES FUNDAMENTALES (White #ffffff section)
+   ========================================================================== */
+.canva-mvv-section {
+    background: var(--mz-white);
+    padding: 92px 0 100px;
+}
+
+.canva-mv-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    max-width: 1040px;
+    margin: 0 auto 64px;
+}
+
+.canva-mv-card {
+    position: relative;
+    border-radius: 26px;
+    padding: 36px 38px 40px;
+    box-shadow: 0 14px 34px rgba(138, 92, 78, 0.12);
+}
+
+.canva-mv-card.mision {
+    background: var(--mz-peach);
+}
+
+.canva-mv-card.vision {
+    background: var(--mz-terracotta);
+}
+
+.canva-mv-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.canva-mv-card.mision h3 {
+    font-size: clamp(1.7rem, 2.8vw, 2.3rem);
+    font-weight: 800;
+    color: var(--mz-terracotta);
+    letter-spacing: -0.01em;
+}
+
+.canva-mv-card.vision h3 {
+    font-size: clamp(1.7rem, 2.8vw, 2.3rem);
+    font-weight: 800;
+    color: var(--mz-peach);
+    letter-spacing: -0.01em;
+}
+
+.canva-mv-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #faf6f4;
+    color: var(--mz-terracotta);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.canva-mv-card p {
+    font-size: 0.98rem;
+    line-height: 1.62;
+    color: #ffffff;
+}
+
+.canva-mv-card p strong {
+    font-weight: 700;
+}
+
+.canva-values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    max-width: 1040px;
+    margin: 0 auto;
+}
+
+.canva-value-card {
+    background: #ffffff;
+    border: 1px solid #f0e4de;
+    border-radius: 20px;
+    padding: 26px 22px 28px;
+    box-shadow: 0 10px 26px rgba(138, 92, 78, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.canva-value-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 34px rgba(138, 92, 78, 0.14);
+}
+
+.canva-value-icon {
+    align-self: flex-end;
+    color: var(--mz-peach);
+    margin-bottom: 18px;
+}
+
+.canva-value-card h4 {
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: var(--mz-peach);
+    line-height: 1.25;
+    margin-bottom: 10px;
+    letter-spacing: 0;
+}
+
+.canva-value-card p {
+    font-size: 0.85rem;
+    color: var(--mz-body-gray);
+    line-height: 1.5;
+}
+
+/* ==========================================================================
+   RESPONSIVE ADJUSTMENTS
+   ========================================================================== */
+@media (max-width: 992px) {
+    .canva-centro-grid,
+    .canva-about-grid,
+    .canva-mv-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .canva-pillars-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .canva-values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    body.canva-theme .nav-menu {
+        background-color: var(--mz-peach) !important;
+        border-top: 1px solid rgba(255, 255, 255, 0.35) !important;
+        flex-direction: column;
+        gap: 18px !important;
+        z-index: 999;
+    }
+
+    body.canva-theme .nav-links-container.active .nav-menu,
+    body.canva-theme .nav-menu.active {
+        transform: translateY(0) !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+
+    .canva-hero {
+        min-height: 78vh;
+        padding: 48px 18px;
+    }
+
+    .canva-hero-logo {
+        max-width: 310px;
+    }
+
+    .canva-pillars-grid,
+    .canva-values-grid,
+    .canva-profile-card {
+        grid-template-columns: 1fr;
+    }
+
+    .canva-profile-photo {
+        min-height: 300px;
+    }
+
+    .canva-centro,
+    .canva-pillars,
+    .canva-about,
+    .canva-mvv-section {
+        padding: 64px 0;
+    }
+}
